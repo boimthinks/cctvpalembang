@@ -7,7 +7,7 @@ category: "Panduan Teknis"
 tags: ["cctv colorvu malam berwarna", "cctv full color palembang", "kamera cctv malam", "paket cctv palembang"]
 image: "/images/blog/kamera-cctv-colorvu-rekaman-berwarna-malam.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apa bedanya ColorVu dengan kamera infra merah biasa?"
     answer: "Kamera infra merah memancarkan cahaya yang tidak terlihat mata, sehingga rekaman malam hari hanya hitam putih. ColorVu memakai lensa bukaan besar ditambah lampu putih hangat, jadi warna tetap terekam, misalnya baju merah atau mobil biru. Konsekuensinya, lampu putih itu terlihat menyala di lokasi."
