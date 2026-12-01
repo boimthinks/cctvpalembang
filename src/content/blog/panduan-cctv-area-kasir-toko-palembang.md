@@ -7,7 +7,7 @@ category: "Panduan Bisnis"
 tags: ["cctv kasir toko", "cctv area kasir palembang", "selisih uang kasir", "pasang cctv ruko palembang"]
 image: "/images/blog/panduan-cctv-area-kasir-toko-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Kenapa CCTV kasir saya merekam wajah kasir tetapi tidak merekam uangnya?"
     answer: "Karena kamera dipasang menghadap wajah kasir, bukan menghadap meja. Untuk selisih uang, kamera harus melihat tangan dan uang di atas meja, bukan hanya ekspresi orang. Sudut yang tepat adalah dari atas depan meja dengan kemiringan 45 sampai 60 derajat."
