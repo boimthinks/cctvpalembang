@@ -7,7 +7,7 @@ category: "Panduan Teknis"
 tags: ["nvr poe cctv gudang", "cctv kantor palembang", "ip camera gudang", "instalasi cctv pabrik palembang"]
 image: "/images/blog/sistem-cctv-nvr-poe-kantor-gudang-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apa bedanya NVR PoE dengan DVR analog biasa?"
     answer: "DVR analog menerima sinyal video lewat kabel coaxial dari kamera analog, lalu menyimpannya. NVR PoE menerima data digital lewat kabel LAN, sekaligus mengirim daya ke kamera melalui kabel yang sama. Karena itu NVR PoE tidak membutuhkan adaptor terpisah di setiap kamera."
