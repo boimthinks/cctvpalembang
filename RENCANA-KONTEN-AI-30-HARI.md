@@ -44,9 +44,9 @@ Setiap artikel blog di bawah ini dirancang untuk menargetkan kata kunci informas
 | :--- | :--- | :--- | :--- |
 | 19 | Pasang CCTV di Ilir Timur Palembang: Tips Pilih Teknisi Lokal | pasang cctv ilir timur palembang | `/layanan/pasang-cctv-rumah-palembang/` |
 | 20 | Solusi Keamanan CCTV untuk Perumahan di Jakabaring dan Plaju | pasang cctv jakabaring plaju | `/layanan/pasang-cctv-rumah-palembang/` |
-| 21 | Rekomendasi CCTV Tanpa Kabel WiFi untuk Kost dan Kontrakan Palembang | cctv wifi tanpa kabel palembang | `/layanan/paket-cctv-palembang-murah/` |
-| 22 | Instalasi CCTV Area Parkir Gedung dan Perkantoran Palembang | cctv area parkir palembang | `/layanan/instalasi-ip-camera-gedung-pabrik-palembang/` |
-| 23 | CCTV Solar Cell Panel Surya untuk Kebun dan Tambak Luar Kota Palembang | cctv solar cell panel surya | `/layanan/instalasi-ip-camera-gedung-pabrik-palembang/` |
+| 21 | CCTV WiFi Tanpa Kabel untuk Kos dan Kontrakan di Palembang | cctv wifi tanpa kabel palembang | `/layanan/paket-cctv-palembang-murah/` | 📝 Draf (`cctv-wifi-tanpa-kabel-kos-kontrakan-palembang`) |
+| 22 | Panduan Memasang CCTV Area Parkir Ruko dan Kantor Palembang | cctv area parkir palembang | `/layanan/instalasi-ip-camera-gedung-pabrik-palembang/` | 📝 Draf (`cctv-area-parkir-ruko-kantor-palembang`) |
+| 23 | Cara Pasang CCTV Solar Cell di Kebun Sekitar Palembang | cctv solar cell panel surya | `/layanan/instalasi-ip-camera-gedung-pabrik-palembang/` | 📝 Draf (`cctv-solar-cell-panel-surya-kebun-palembang`) |
 | 24 | Aspek Hukum Pemasangan CCTV di Tempat Umum dan Privasi Tetangga | hukum pemasangan cctv | `/layanan/pasang-cctv-rumah-palembang/` |
 
 ### Klaster E: Fitur Canggih & Smart Security
@@ -54,9 +54,9 @@ Setiap artikel blog di bawah ini dirancang untuk menargetkan kata kunci informas
 | :--- | :--- | :--- | :--- |
 | 25 | CCTV dengan Audio Dua Arah Bisa Bicara Langsung Lewat HP | cctv audio dua arah | `/layanan/pasang-cctv-rumah-palembang/` |
 | 26 | Fitur AI Human and Vehicle Detection pada CCTV Cegah Alarm Palsu | cctv ai human detection | `/layanan/pasang-cctv-ruko-toko-palembang/` |
-| 27 | Tips Mengatur Sudut Pandang Lensa CCTV 2.8mm vs 3.6mm | lensa cctv 2.8mm vs 3.6mm | `/layanan/pasang-cctv-ruko-toko-palembang/` |
+| 27 | Cara Memilih Lensa CCTV 2.8mm atau 3.6mm untuk Ruko | lensa cctv 2.8mm vs 3.6mm | `/layanan/pasang-cctv-ruko-toko-palembang/` | 📝 Draf (`lensa-cctv-2-8mm-vs-3-6mm-ruko-palembang`) |
 | 28 | Cara Menyambungkan CCTV ke Smart TV dan Banyak HP Keluarga | cctv ke smart tv | `/layanan/pasang-cctv-rumah-palembang/` | 📝 Draf (`cara-menyambungkan-cctv-ke-smart-tv-banyak-hp-palembang`) |
-| 29 | Checklist Perawatan Rutin CCTV Tahunan Agar Tahan Lebih dari 5 Tahun | perawatan rutin cctv | `/layanan/jasa-servis-maintenance-cctv-palembang/` |
+| 29 | Checklist Perawatan CCTV Tahunan agar Awet dan Andal | perawatan rutin cctv | `/layanan/jasa-servis-maintenance-cctv-palembang/` | 📝 Draf (`checklist-perawatan-cctv-tahunan-palembang`) |
 | 30 | Perbandingan Biaya CCTV Online Cloud vs Rekaman Harddisk Lokal | cctv cloud vs harddisk | `/layanan/paket-cctv-palembang-murah/` |
 
 ---

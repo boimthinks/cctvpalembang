@@ -1,13 +1,13 @@
 ---
 title: "Harddisk CCTV Surveillance vs Harddisk Komputer Biasa"
 description: "Kenapa harddisk komputer cepat rusak di DVR? Ini perbedaan harddisk surveillance dan desktop dari pola kerja, teknologi, sampai cara membaca tanda kerusakannya."
-publishDate: 2026-12-03
+publishDate: 2026-12-04
 author: "Martha Rhino"
 category: "Panduan Teknis"
 tags: ["harddisk cctv surveillance", "harddisk dvr rusak", "seagate skyhawk wd purple", "servis cctv palembang"]
 image: "/images/blog/harddisk-cctv-surveillance-vs-harddisk-komputer.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Bolehkah memakai harddisk komputer biasa untuk DVR CCTV?"
     answer: "Secara teknis bisa, sistem akan menyala dan merekam. Tetapi umurnya jauh lebih pendek. Harddisk desktop dirancang untuk pemakaian beberapa jam sehari, bukan 24 jam terus-menerus. Kami sering menemukan harddisk jenis ini rusak dalam 6 sampai 12 bulan pada sistem yang merekam nonstop."
