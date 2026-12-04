@@ -1,13 +1,13 @@
 ---
 title: "Cara Menyambungkan CCTV ke Smart TV dan Banyak HP Keluarga"
 description: "Panduan menampilkan CCTV di smart TV dan membagikan akses ke beberapa HP keluarga: HDMI, NVR, aplikasi, batas jumlah pengguna, dan pengaturan keamanannya."
-publishDate: 2026-12-04
+publishDate: 2026-12-05
 author: "Martha Rhino"
 category: "Panduan Teknis"
 tags: ["cctv ke smart tv", "share cctv banyak hp", "cctv online palembang", "aplikasi cctv hp"]
 image: "/images/blog/cara-menyambungkan-cctv-smart-tv-banyak-hp.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Bisakah CCTV DVR disambungkan ke smart TV tanpa internet?"
     answer: "Bisa. Sambungkan DVR ke TV memakai kabel HDMI, lalu pilih sumber input yang sesuai. Cara ini menampilkan langsung tanpa internet dan tanpa aplikasi. Kekurangannya, TV harus berada dekat DVR karena panjang kabel HDMI terbatas."
