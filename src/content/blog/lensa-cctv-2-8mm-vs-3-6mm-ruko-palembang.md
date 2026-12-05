@@ -1,13 +1,13 @@
 ---
 title: "Cara Memilih Lensa CCTV 2.8mm atau 3.6mm untuk Ruko"
 description: "Bingung memilih lensa CCTV 2.8mm atau 3.6mm untuk ruko di Palembang? Ini hitungan jarak pandang, sudut, dan ruang yang cocok untuk kasir sampai parkir."
-publishDate: 2026-12-05
+publishDate: 2026-12-06
 author: "Martha Rhino"
 category: "Panduan Pembelian"
 tags: ["lensa cctv 2.8mm vs 3.6mm", "sudut pandang cctv ruko", "pilih lensa cctv palembang", "pasang cctv ruko palembang"]
 image: "/images/blog/lensa-cctv-2-8mm-vs-3-6mm-ruko-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Mana yang lebih baik untuk ruko, lensa 2.8mm atau 3.6mm?"
     answer: "Tergantung letak kamera. Lensa 2.8mm cocok untuk area sempit dan dekat seperti kasir, pintu masuk, dan lorong, karena sudut pandangnya lebar. Lensa 3.6mm lebih tepat untuk melihat ujung lorong panjang, parkir di depan toko, atau rak belakang yang jaraknya lebih dari 6 meter."
