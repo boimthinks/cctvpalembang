@@ -1,13 +1,13 @@
 ---
 title: "Cara Pasang CCTV Solar Cell di Kebun Sekitar Palembang"
 description: "Panduan pasang CCTV solar cell 4G di kebun, tambak, dan proyek luar Palembang. Bahas ukuran panel surya, kapasitas baterai, posisi tiang, dan kendala sinyal."
-publishDate: 2026-12-06
+publishDate: 2026-12-07
 author: "Martha Rhino"
 category: "Panduan Teknis"
 tags: ["cctv solar cell palembang", "cctv kebun sawit 4g", "cctv panel surya sumsel", "pasang cctv banyuasin ogan ilir"]
 image: "/images/blog/cctv-solar-cell-panel-surya-kebun-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apakah CCTV solar cell bisa menyala 24 jam saat mendung berhari-hari?"
     answer: "Bisa, asalkan kapasitas baterai dan panel surya dihitung untuk cadangan dua sampai tiga hari tanpa matahari penuh. Baterai kecil yang hanya cukup untuk satu malam akan membuat kamera mati saat musim hujan di Sumatera Selatan."
