@@ -1,13 +1,13 @@
 ---
 title: "CCTV WiFi Tanpa Kabel untuk Kos dan Kontrakan Palembang"
 description: "Solusi CCTV WiFi tanpa kabel untuk kos dan kontrakan di Palembang. Bahas titik kamera, kekuatan sinyal, kuota, privasi penghuni, dan biaya pasangnya."
-publishDate: 2026-12-07
+publishDate: 2026-12-08
 author: "Martha Rhino"
 category: "Panduan Pemasangan"
 tags: ["cctv wifi tanpa kabel palembang", "cctv kos kontrakan", "kamera wifi kos palembang", "pasang cctv tanpa kabel"]
 image: "/images/blog/cctv-wifi-tanpa-kabel-kos-kontrakan-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apakah CCTV WiFi bisa dipasang tanpa menarik kabel sama sekali?"
     answer: "Kamera WiFi tetap butuh kabel daya listrik ke stopkontak. Yang tidak perlu ditarik adalah kabel video atau kabel jaringan. Jika stopkontak jauh, kamera bisa memakai adaptor dengan kabel ekstensi atau sistem baterai, tetapi dayanya tetap harus diisi."
