@@ -42,12 +42,12 @@ Setiap artikel blog di bawah ini dirancang untuk menargetkan kata kunci informas
 ### Klaster D: Kebutuhan Spesifik & Area Lokal Palembang (Geotargeting)
 | Hari | Judul Artikel | Target Keyword Utama | Internal Link Money Page |
 | :--- | :--- | :--- | :--- |
-| 19 | Pasang CCTV di Ilir Timur Palembang: Tips Pilih Teknisi Lokal | pasang cctv ilir timur palembang | `/layanan/pasang-cctv-rumah-palembang/` |
-| 20 | Solusi Keamanan CCTV untuk Perumahan di Jakabaring dan Plaju | pasang cctv jakabaring plaju | `/layanan/pasang-cctv-rumah-palembang/` |
+| 19 | Pasang CCTV di Ilir Timur Palembang Pilih Teknisi Lokal | pasang cctv ilir timur palembang | `/layanan/pasang-cctv-rumah-palembang/` | 📝 Draf (`pasang-cctv-ilir-timur-palembang-teknisi-lokal`) |
+| 20 | Keamanan CCTV Perumahan Jakabaring dan Plaju Palembang | pasang cctv jakabaring plaju | `/layanan/pasang-cctv-rumah-palembang/` | 📝 Draf (`keamanan-cctv-perumahan-jakabaring-plaju-palembang`) |
 | 21 | CCTV WiFi Tanpa Kabel untuk Kos dan Kontrakan di Palembang | cctv wifi tanpa kabel palembang | `/layanan/paket-cctv-palembang-murah/` | 📝 Draf (`cctv-wifi-tanpa-kabel-kos-kontrakan-palembang`) |
 | 22 | Panduan Memasang CCTV Area Parkir Ruko dan Kantor Palembang | cctv area parkir palembang | `/layanan/instalasi-ip-camera-gedung-pabrik-palembang/` | 📝 Draf (`cctv-area-parkir-ruko-kantor-palembang`) |
 | 23 | Cara Pasang CCTV Solar Cell di Kebun Sekitar Palembang | cctv solar cell panel surya | `/layanan/instalasi-ip-camera-gedung-pabrik-palembang/` | 📝 Draf (`cctv-solar-cell-panel-surya-kebun-palembang`) |
-| 24 | Aspek Hukum Pemasangan CCTV di Tempat Umum dan Privasi Tetangga | hukum pemasangan cctv | `/layanan/pasang-cctv-rumah-palembang/` |
+| 24 | Aspek Hukum Pasang CCTV Rumah dan Privasi Tetangga Palembang | hukum pemasangan cctv | `/layanan/pasang-cctv-rumah-palembang/` | 📝 Draf (`aspek-hukum-pasang-cctv-rumah-privasi-tetangga-palembang`) |
 
 ### Klaster E: Fitur Canggih & Smart Security
 | Hari | Judul Artikel | Target Keyword Utama | Internal Link Money Page |

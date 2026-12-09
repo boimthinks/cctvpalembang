@@ -7,7 +7,7 @@ category: "Panduan Servis"
 tags: ["perawatan cctv palembang", "servis cctv tahunan", "maintenance cctv kantor", "cek harddisk dvr"]
 image: "/images/blog/checklist-perawatan-cctv-tahunan-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Seberapa sering CCTV perlu dibersihkan?"
     answer: "Lensa dan housing sebaiknya dibersihkan setiap satu sampai tiga bulan, tergantung lokasi. Kamera di pinggir jalan raya dan area berdebu perlu lebih sering. Debu tipis sudah cukup membuat gambar malam terlihat berkabut."

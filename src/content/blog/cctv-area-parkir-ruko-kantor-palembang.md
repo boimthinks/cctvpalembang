@@ -1,13 +1,13 @@
 ---
 title: "Panduan Memasang CCTV Area Parkir Ruko dan Kantor Palembang"
 description: "Cara memasang CCTV area parkir ruko dan kantor di Palembang. Bahas sudut kamera, lampu, baca plat nomor, titik buta, dan pilihan kamera outdoor."
-publishDate: 2026-12-08
+publishDate: 2026-12-09
 author: "Martha Rhino"
 category: "Panduan Pemasangan"
 tags: ["cctv area parkir palembang", "kamera parkir ruko", "cctv kantor palembang", "pasang cctv outdoor parkir"]
 image: "/images/blog/cctv-area-parkir-ruko-kantor-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Berapa titik kamera ideal untuk area parkir ruko?"
     answer: "Untuk parkir depan ruko dengan 4 sampai 6 kendaraan, dua titik sudah cukup: satu menghadap jalur masuk dan satu menghadap deretan kendaraan. Tambah satu titik di sisi belakang jika parkir memanjang atau ada gang samping."
