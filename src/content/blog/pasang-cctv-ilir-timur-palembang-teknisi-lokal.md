@@ -1,13 +1,13 @@
 ---
 title: "Pasang CCTV di Ilir Timur Palembang Pilih Teknisi Lokal"
 description: "Cara memilih teknisi pasang CCTV di Ilir Timur Palembang. Cek cara kerja, legalitas, titik kamera, dan biaya paket agar pemasangan tidak salah arah."
-publishDate: 2026-12-10
+publishDate: 2026-12-11
 author: "Martha Rhino"
 category: "Panduan Pemasangan"
 tags: ["pasang cctv ilir timur palembang", "teknisi cctv palembang", "jasa pasang cctv palembang", "cctv rumah palembang"]
 image: "/images/blog/pasang-cctv-ilir-timur-palembang-teknisi-lokal.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apakah teknisi CCTV dari luar kota lebih murah?"
     answer: "Di atas kertas bisa lebih murah, tetapi biaya perjalanan dan waktu tunggu sering menutup selisihnya. Untuk kunjungan servis, teknisi yang berbasis di Palembang jauh lebih cepat datang dibanding teknisi yang harus menyeberang dari kota lain."
