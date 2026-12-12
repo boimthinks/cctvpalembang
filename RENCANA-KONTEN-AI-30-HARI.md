@@ -97,3 +97,16 @@ Prompt gambar kedelapan artikel sudah dicatat di
 memakai gambar bawaan `/images/blog/default.webp` agar build tetap lolos.
 Draft tidak menaut ke draft lain supaya `cek_tautan.py` tetap bersih saat
 artikel diterbitkan satu per satu.
+
+## DRAF TAMBAHAN (per 2026-12-12)
+
+Empat draft baru, tanggal rencana berderet, gambar masih menunggu antrean:
+
+| Tanggal | Slug | Kategori | Money Page |
+| --- | --- | --- | --- |
+| 2026-12-17 | `perbedaan-kompresi-h264-h265-dvr-cctv-palembang` | Panduan Pemasangan | `/layanan/paket-cctv-palembang-murah/` |
+| 2026-12-18 | `kamera-bullet-dome-ptz-pilihan-bentuk-palembang` | Panduan Pemasangan | `/layanan/pasang-cctv-rumah-palembang/` |
+| 2026-12-19 | `power-supply-sentral-atau-adaptor-per-kamera-cctv` | Panduan Pemasangan | `/layanan/instalasi-ip-camera-gedung-pabrik-palembang/` |
+| 2026-12-20 | `rekaman-terus-menerus-atau-deteksi-gerakan-cctv` | Panduan Pemasangan | `/layanan/pasang-cctv-rumah-palembang/` |
+
+Keempat draft tidak saling menaut agar `cek_tautan.py` bersih selama penerbitan bertahap.

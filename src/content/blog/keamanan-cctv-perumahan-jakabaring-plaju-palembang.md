@@ -1,13 +1,13 @@
 ---
 title: "Keamanan CCTV Perumahan Jakabaring dan Plaju Palembang"
 description: "Rencana CCTV untuk perumahan Jakabaring dan Plaju Palembang. Bahas titik gerbang, carport, jalan lingkungan, kabel, dan biaya paket yang masuk akal."
-publishDate: 2026-12-11
+publishDate: 2026-12-12
 author: "Martha Rhino"
 category: "Panduan Pemasangan"
 tags: ["pasang cctv jakabaring plaju", "cctv perumahan palembang", "pasang cctv rumah palembang", "keamanan perumahan"]
 image: "/images/blog/keamanan-cctv-perumahan-jakabaring-plaju-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apakah CCTV perumahan cukup dipasang di gerbang saja?"
     answer: "Belum cukup. Gerbang hanya merekam kendaraan yang masuk. Kejadian di carport, halaman, dan lorong samping rumah sering luput. Minimal dua kamera per rumah, satu menghadap gerbang dan satu menghadap carport."
