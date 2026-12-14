@@ -1,13 +1,13 @@
 ---
 title: "Aspek Hukum Pasang CCTV Rumah dan Privasi Tetangga Palembang"
 description: "Batas aman memasang CCTV di rumah menurut aturan privasi dan pelindungan data pribadi. Bahas sudut kamera, rekaman, papan pemberitahuan, dan sengketa tetangga."
-publishDate: 2026-12-12
+publishDate: 2026-12-14
 author: "Martha Rhino"
 category: "Panduan Pemasangan"
 tags: ["hukum pemasangan cctv", "privasi tetangga cctv", "pasang cctv rumah palembang", "aturan cctv rumah"]
 image: "/images/blog/aspek-hukum-pasang-cctv-rumah-privasi-tetangga-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apakah memasang CCTV di rumah sendiri perlu izin?"
     answer: "Untuk kamera yang hanya merekam area milik sendiri, umumnya tidak perlu izin khusus. Yang perlu dijaga adalah sudut kamera agar tidak masuk ke area privat tetangga. Kalau rumah berada di perumahan dengan aturan pengelola, tanyakan dulu ketentuannya."
