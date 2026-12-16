@@ -1,13 +1,13 @@
 ---
 title: "CCTV Audio Dua Arah untuk Rumah dan Ruko di Palembang"
 description: "Panduan CCTV audio dua arah: cara kerja mikrofon dan speaker, syarat DVR dan jaringan, batas privasi, serta titik yang layak dipasang di Palembang."
-publishDate: 2026-12-13
+publishDate: 2026-12-16
 author: "Martha Rhino"
 category: "Panduan Teknis"
 tags: ["cctv audio dua arah", "kamera cctv bicara", "pasang cctv rumah palembang", "cctv ruko palembang"]
 image: "/images/blog/cctv-audio-dua-arah-rumah-ruko-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apakah semua kamera CCTV punya audio dua arah?"
     answer: "Tidak. Harus ada kamera dengan mikrofon dan speaker bawaan, atau unit tambahan yang mendukung keduanya. Kamera yang hanya punya mikrofon biasanya cuma merekam suara satu arah, tanpa bisa memutar suara dari HP."
