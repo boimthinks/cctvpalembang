@@ -1,13 +1,13 @@
 ---
 title: "Fitur AI Human dan Vehicle Detection pada CCTV Palembang"
 description: "Cara kerja AI human dan vehicle detection pada CCTV, bedanya dengan deteksi gerak biasa, setting zona, sampai batasannya di ruko dan gudang Palembang."
-publishDate: 2026-12-14
+publishDate: 2026-12-17
 author: "Martha Rhino"
 category: "Panduan Teknis"
 tags: ["cctv ai human detection", "vehicle detection cctv", "cctv ruko palembang", "alarm palsu cctv"]
 image: "/images/blog/fitur-ai-human-vehicle-detection-cctv-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apa beda deteksi gerak biasa dengan AI human detection?"
     answer: "Deteksi gerak biasa bereaksi pada perubahan piksel, jadi daun bergerak atau hujan bisa memicu alarm. AI human detection memeriksa bentuk objek dan hanya mengirim notifikasi bila yang terdeteksi menyerupai manusia."
