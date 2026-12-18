@@ -20,7 +20,7 @@ faq:
     answer: "Kabel CCTV RG59 dihitung per meter untuk penambahan di luar kuota paket. Sebelum pasang, teknisi melakukan survei titik dan menghitung total kebutuhan kabel lebih dulu, sehingga biaya tambahan disepakati sebelum pemasangan dimulai, bukan setelah selesai."
 ---
 
-# Rincian Biaya Pasang CCTV 4 Kamera di Palembang Tanpa Biaya Tersembunyi
+## Rincian Biaya Pasang CCTV 4 Kamera di Palembang Tanpa Biaya Tersembunyi
 
 Hampir setiap minggu kami menerima telepon dengan pola cerita yang sama. Pelanggan baru saja pasang CCTV 4 kamera di rumahnya, dijanjikan harga murah oleh teknisi lepasan, lalu di akhir pekerjaan muncul tagihan tambahan untuk kabel, bor, dan setting HP. Total biayanya malah melebihi penawaran resmi kami di [CCTV Palembang](/). Setelah dua kali mengalami hal ini, mereka memutuskan bongkar dan pasang ulang.
 

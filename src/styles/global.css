@@ -251,4 +251,9 @@
 
 .markdown-content img {
   @apply rounded-xl my-6 w-full object-cover shadow-lg border border-slate-700;
+  /* GAMBAR MARKDOWN TIDAK PUNYA width/height. aspect-ratio menahan ruang
+     sebelum gambar dimuat supaya tata letak tidak bergeser (CLS) dan agen
+     bisa menemukan posisi elemen secara stabil. */
+  aspect-ratio: 4 / 3;
+  height: auto;
 }

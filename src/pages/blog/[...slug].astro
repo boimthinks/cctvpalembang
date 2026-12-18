@@ -61,7 +61,7 @@ const authorProfiles: Record<string, { url: string; role: string; bio: string; p
 
 const authorProfile = authorProfiles[post.data.author];
 
-// JSON-LD Schemas: Article, Breadcrumbs, FAQPage
+// JSON-LD Schemas: Article, Breadcrumbs
 const articleSchema = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -101,21 +101,6 @@ const breadcrumbSchema = {
 };
 
 const additionalSchemas: Record<string, any>[] = [articleSchema, breadcrumbSchema];
-
-if (post.data.faq && post.data.faq.length > 0) {
-  additionalSchemas.push({
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: post.data.faq.map((item: any) => ({
-      '@type': 'Question',
-      name: item.question,
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: item.answer,
-      },
-    })),
-  });
-}
 ---
 
 <BaseLayout
