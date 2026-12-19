@@ -1,13 +1,13 @@
 ---
 title: "CCTV Cloud vs Rekaman Harddisk Lokal untuk Usaha Palembang"
 description: "Perbandingan CCTV cloud dan rekaman harddisk lokal untuk usaha di Palembang: biaya, ketahanan internet, lama rekaman, dan kapan sebaiknya digabung."
-publishDate: 2026-12-15
+publishDate: 2026-12-20
 author: "Martha Rhino"
 category: "Panduan Bisnis"
 tags: ["cctv cloud", "rekaman cctv harddisk", "cctv usaha palembang", "penyimpanan rekaman cctv"]
 image: "/images/blog/cctv-cloud-vs-rekaman-harddisk-lokal-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apakah CCTV cloud tetap merekam saat internet mati?"
     answer: "Umumnya tidak. Kamera yang hanya mengandalkan cloud akan berhenti mengirim rekaman ketika internet putus. Sebagian kamera menyimpan cadangan di kartu memori, tetapi kapasitasnya terbatas dan mudah penuh."
