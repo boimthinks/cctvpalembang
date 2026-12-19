@@ -1,6 +1,6 @@
 ---
-title: "Rincian Biaya Pasang CCTV 4 Kamera di Palembang Tanpa Biaya Tersembunyi"
-description: "Rincian biaya pasang CCTV 4 kamera di Palembang tahun 2026. Breakdown harga per komponen paket Rp 2.850.000, perbandingan Analog HD, Full Color, dan IP PoE, plus daftar biaya tersembunyi yang harus Anda waspadai."
+title: "Biaya Pasang CCTV 4 Kamera Palembang Tanpa Biaya Tersembunyi"
+description: "Rincian biaya pasang CCTV 4 kamera di Palembang 2026: breakdown paket Rp 2.850.000, perbandingan Analog HD, Full Color, IP PoE, dan biaya tersembunyi."
 publishDate: 2026-11-21
 author: "Martha Rhino"
 category: "Panduan Biaya"

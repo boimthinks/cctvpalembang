@@ -1,6 +1,6 @@
 ---
-title: "Estimasi Biaya Pasang CCTV Rumah di Palembang Rincian Paket Hemat Tanpa DP"
-description: "Panduan lengkap estimasi biaya pasang CCTV rumah di Palembang. Rincian harga paket 2 hingga 4 kamera, material pipa conduit, tips hemat, dan jaminan bayar setelah selesai pasang."
+title: "Biaya Pasang CCTV Rumah di Palembang: Paket Hemat Tanpa DP"
+description: "Estimasi biaya pasang CCTV rumah di Palembang: rincian paket 2 sampai 4 kamera, material pipa conduit, tips hemat, dan jaminan bayar setelah selesai pasang."
 publishDate: 2026-11-07
 author: "Martha Rhino"
 category: "Panduan Biaya"

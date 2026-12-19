@@ -1,6 +1,6 @@
 ---
 title: "Penyebab Kamera CCTV Mati Total dan Cara Mengatasinya"
-description: "Teknisi Palembang bahas penyebab kamera CCTV mati total dari adaptor, konektor DC, kabel putus, sampai kamera sekarat. Tabel diagnosa lengkap dan solusi perbaikannya."
+description: "Teknisi Palembang bahas penyebab kamera CCTV mati total dari adaptor, konektor DC, kabel putus, sampai kamera sekarat, plus tabel diagnosa dan solusinya."
 publishDate: 2026-11-18
 author: "Martha Rhino"
 category: "Panduan Servis"

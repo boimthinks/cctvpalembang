@@ -1,6 +1,6 @@
 ---
-title: "CCTV Mati Setelah Petir di Palembang: Proteksi Grounding dan Surge Arrester"
-description: "Kenapa kamera CCTV mati setelah hujan petir, jalur masuk tegangan lebih, standar tahanan grounding, dan cara memasang surge arrester agar DVR tidak jebol lagi."
+title: "CCTV Mati Setelah Petir di Palembang: Proteksi Grounding"
+description: "Kenapa CCTV mati setelah hujan petir, jalur masuk tegangan lebih, standar tahanan grounding, dan cara pasang surge arrester agar DVR tidak jebol lagi."
 publishDate: 2026-11-17
 author: "Martha Rhino"
 category: "Panduan Teknis"
