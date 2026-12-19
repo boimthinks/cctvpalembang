@@ -55,6 +55,20 @@ Pada perangkat yang masih terhubung ke jaringan lokal, buka ConfigTool di komput
 
 Untuk pengguna DMSS, akun cloud lebih mudah dipulihkan. Bila akun langsung terikat ke perangkat oleh satu owner, reset password akun cloud tidak merusak pengaturan rekaman. Yang perlu Anda siapkan hanya email aktif dan nomor HP yang terdaftar.
 
+## Perbandingan jalur reset Hikvision dan Dahua
+
+Dari uraian di atas, perbedaan jalur pemulihan kedua merek bisa diringkas dalam tabel berikut.
+
+| Aspek | Hikvision | Dahua |
+|---|---|---|
+| Tautan di layar login | Forgot Password, lalu jawab pertanyaan keamanan | Jalur reset lewat aplikasi lokal atau halaman pemulihan |
+| Aplikasi lokal di komputer | SADP resmi (Windows) | ConfigTool (Windows) |
+| Cara meminta kode | Ekspor berkas XML dari SADP | Tampilkan kode QR atau ekspor XML dari ConfigTool |
+| Data yang disiapkan saat aktivasi | Tiga pertanyaan keamanan dan email pemulihan | Email dan nomor HP terdaftar |
+| Aplikasi cloud di HP | Hik-Connect | DMSS |
+| Permintaan resmi ke distributor | Nomor seri dari label perangkat, siapkan 1 sampai 2 hari kerja | Bila jalur lokal dan cloud gagal, eskalasi ke dukungan resmi |
+| Yang tidak boleh dilakukan | Tool reset pihak ketiga dan firmware tidak resmi | Tool reset pihak ketiga dan firmware tidak resmi |
+
 ## Reset lewat ponsel saat di luar kota
 
 Banyak pemilik properti di Palembang tinggal di luar kota dan memantau CCTV dari jauh. Ketika password DVR terlupa, satu-satunya harapan adalah akun aplikasi. Selama akun cloud masih aktif dan perangkat masih terhubung ke internet, kamera tetap bisa dilihat lewat HP tanpa perlu menyentuh DVR sama sekali.
