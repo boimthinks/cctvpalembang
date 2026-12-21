@@ -1,13 +1,13 @@
 ---
 title: "Cara Menambah Titik Kamera ke DVR Lama Tanpa Ganti Sistem"
 description: "Langkah menambah kamera ke DVR lama di Palembang: cek sisa kanal, daya adaptor, kapasitas harddisk, kompatibilitas kamera, dan jalur kabel conduit."
-publishDate: 2026-12-16
+publishDate: 2026-12-21
 author: "Martha Rhino"
 category: "Panduan Pemasangan"
 tags: ["tambah kamera cctv", "upgrade dvr cctv", "pasang cctv palembang", "titik kamera baru"]
 image: "/images/blog/tambah-titik-kamera-dvr-lama-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apakah kamera baru harus merek yang sama dengan DVR lama?"
     answer: "Tidak harus, asalkan teknologinya cocok. DVR Turbo HD umumnya menerima kamera HD-TVI, AHD, dan HD-CVI. Merek berbeda biasanya tetap terbaca, tetapi beberapa fitur khusus mungkin tidak aktif."
