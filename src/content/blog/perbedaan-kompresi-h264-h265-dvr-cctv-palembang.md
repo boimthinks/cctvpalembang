@@ -1,13 +1,13 @@
 ---
 title: "Perbedaan Kompresi H.264 dan H.265 pada DVR CCTV Palembang"
 description: "Beda H.264 dan H.265 pada DVR CCTV: ukuran rekaman, beban prosesor, kompatibilitas perangkat lama, dan cara memilih codec agar masa simpan lebih panjang."
-publishDate: 2026-12-17
+publishDate: 2026-12-23
 author: "Martha Rhino"
 category: "Panduan Pemasangan"
 tags: ["kompresi h265", "h264 vs h265 dvr", "masa rekam cctv", "pasang cctv palembang"]
 image: "/images/blog/perbedaan-kompresi-h264-h265-dvr-cctv-palembang.webp"
 featured: false
-draft: true
+draft: false
 faq:
   - question: "Apakah H.265 selalu lebih hemat ruang harddisk daripada H.264?"
     answer: "Pada kondisi gambar yang sama, H.265 umumnya menghasilkan berkas 30 sampai 50 persen lebih kecil. Namun penghematan itu berkurang saat gambar banyak bergerak atau saat kamera dipasang di area gelap dengan butiran noise tinggi."
