@@ -1,13 +1,13 @@
 ---
 title: "Kamera Bullet, Dome, atau PTZ untuk Bangunan Palembang"
 description: "Panduan memilih bentuk kamera CCTV untuk rumah, ruko, dan gudang di Palembang: kelebihan bullet, dome, dan PTZ, arah pandang, dan risiko vandalisme."
-publishDate: 2026-12-23
+publishDate: 2026-12-18
 author: "Martha Rhino"
 category: "Panduan Pemasangan"
 tags: ["jenis kamera cctv", "kamera bullet", "kamera dome", "ptz cctv", "pasang cctv palembang"]
 image: "/images/blog/kamera-bullet-dome-ptz-pilihan-bentuk-palembang.webp"
 featured: false
-draft: false
+draft: true
 faq:
   - question: "Mana yang lebih baik untuk rumah, kamera bullet atau dome?"
     answer: "Untuk area luar yang menghadap jalan, bullet lebih baik karena arah pandangnya jelas dan jangkauan infra merahnya lebih jauh. Untuk area dalam seperti ruang tamu atau teras, dome lebih rapi dan tidak terlihat mencolok."
